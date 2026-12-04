@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Lash & Brow Beauty</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>       
+<nav class="navbar">
+    <a href="#home" class="logo">Lash & Brow Beauty</a>
+
+    <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="services.html">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#about">About Us</a>
+        <a href="contact.html">Contact Us</a>
+    </div>
+</nav>   
+<section id="home" class="hero">
+    <div class="hero-content">
+        <p class="hero-subtitle">YOUR BEAUTY, OUR PASSION</p>
+
+        <h1>Beautiful Lashes. Perfect Brows.</h1>
+
+        <p class="hero-description">
+            Enhance your natural beauty with personalized
+            lash and brow services. From elegant everyday
+            looks to glamorous transformations, our beauty
+            artists are here to help you feel confident
+            and beautiful.
+        </p>
+
+        <div class="hero-buttons">
+           <a href="#booking" class="btn-primary">
+                Book an Appointment
+            </a>
+
+            <a href="#gallery" class="btn-secondary">
+                View Our Work
+            </a>
+        </div>
+    </div>
+</section>
+
+        <p>We specialize in profesional eyelash extensions, lash lifts, and eyebrow services.</p>
+<p>Whether you are looking for a natural everyday look or something more glamorous, our beauty artists are here to help you achieve your desired results.</p>
+
+<p>Discover our services and enjoy a personalized beauty experience designed to make you feel beautiful, confident, and refreshed.</p>
+<button onclick="showWelcomeMessage()">Welcome Message</button>
+
+<section id="services" class="services-section">
+    <h2>Our Services</h2>
+    <p class="services-intro">
+        Discover our professional lash and brow treatments,
+        designed to enhance your natural beauty.
+    </p>
+
+    <div class="services-grid">
+        <div class="service-card">
+            <h3>Eyelash Extensions</h3>
+            <p>Beautiful lash extensions customized to your
+            desired style, from natural to glamorous.</p>
+            <a href="#gallery" class="service-link">View Our Work</a>
+        </div>
+
+        <div class="service-card">
+            <h3>Keratin Lash Lift</h3>
+            <p>Enhance your natural lashes with a beautiful
+            curl for an effortless everyday look.</p>
+            <a href="#gallery" class="service-link">View Our Work</a>
+        </div>
+
+        <div class="service-card">
+            <h3>Brow Shaping</h3>
+            <p>Professional eyebrow shaping to create
+            a polished look that complements your face.</p>
+            <a href="#gallery" class="service-link">View Our Work</a>
+        </div>
+
+        <div class="service-card">
+            <h3>Brow Lamination</h3>
+            <p>Achieve fuller-looking, beautifully styled
+            brows with a smooth and defined appearance.</p>
+            <a href="#gallery" class="service-link">View Our Work</a>
+        </div>
+    </div>
+</section>
+<section id="gallery">
+    <h2>Our Work Gallery</h2>
+    <p>Explore our beautiful lash and brow looks. Each style is customized to complement your natural beauty and personal preferences.</p>
+
+    <div class="gallery-container">
+
+        <div class="gallery-item">
+            <img src="images/classic-lashes.png" alt="Classic eyelash extensions" onclick="openImage(this.src, this.alt)">
+            <h3>Classic Lashes</h3>
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/volume-lashes.png" alt="Volume eyelash extensions" onclick="openImage(this.src, this.alt)">
+            <h3>Volume Lashes</h3>
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/lash-lift.png" alt="Keratin lash lift before and after" onclick="openImage(this.src, this.alt)">
+            <h3>Lash Lift</h3>
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/brow-lamination.png" alt="Brow lamination before and after" onclick="openImage(this.src, this.alt)">
+            <h3>Brow Lamination</h3>
+        </div>
+<div class="gallery-item">
+    <img src="images/brow-shaping.png" alt="Brow Shaping before and after" onclick="openImage(this.src)">
+    <h3>Brow Shaping</h3>
+</div>
+
+    </div>
+</section>
+<!-- Enlarged gallery image -->
+<div id="image-modal" class="image-modal" onclick="closeImage()">
+    <button class="modal-close" onclick="closeImage()" aria-label="Close image">&times;</button>
+    <img id="modal-image" src="" alt="">
+</div>
+
+    
+<section id="about" class="about-section">
+    <div class="about-content">
+        <p class="section-label">GET TO KNOW US</p>
+        <h2>Beauty, Confidence & Care</h2>
+
+        <p>At Lash & Brow Beauty, we believe beauty is about feeling confident and comfortable in your own skin.</p>
+
+        <p>Our experienced beauty artists provide personalized lash and brow services tailored to each client's individual needs and preferences.</p>
+
+        <p>Our goal is to create a welcoming and relaxing environment where every client feels valued, beautiful, and confident.</p>
+    </div>
+</section>
+
+<section id="why-us" class="why-section">
+    <p class="section-label">THE LASH & BROW BEAUTY EXPERIENCE</p>
+    <h2>Why Choose Us?</h2>
+
+    <div class="why-container">
+        <div class="why-card">
+            <h3>Personalized Services</h3>
+            <p>Every client is unique. We customize our treatments to complement your natural beauty and personal style.</p>
+        </div>
+
+        <div class="why-card">
+            <h3>Relaxing Environment</h3>
+            <p>Enjoy a comfortable, welcoming atmosphere designed to make every appointment a pleasant experience.</p>
+        </div>
+
+        <div class="why-card">
+            <h3>Attention to Detail</h3>
+            <p>We focus on precision, quality, and the little details that make every beauty treatment special.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="contact-section">
+    <p class="section-label">GET IN TOUCH</p>
+    <h2>Contact Us</h2>
+    <p class="contact-intro">
+        Ready to enhance your natural beauty?
+        We'd love to hear from you.
+    </p>
+
+    <div class="contact-container">
+
+        <div class="contact-card">
+            <h3>Our Location</h3>
+            <p>Las Vegas, Nevada</p>
+        </div>
+
+        <div class="contact-card">
+            <h3>Phone</h3>
+            <p>
+                <a href="tel:+17025832175">
+                    (702) 583-2175
+                </a>
+            </p>
+        </div>
+
+        <div class="contact-card">
+            <h3>Email</h3>
+            <p>
+                <a href="mailto:support@lashesandbrows.com">
+                    support@lashesandbrows.com
+                </a>
+            </p>
+        </div>
+
+        <div class="contact-card">
+            <h3>Business Hours</h3>
+            <p>Monday - Saturday: 9 AM - 6 PM</p>
+            <p>Sunday: Closed</p>
+        </div>
+
+    </div> 
+<a href="#booking" class="booking-button">
+  Book an Appointment
+</a>
+</section>
+
+<!-- Customer Review Slider -->
+<section id="reviews" class="reviews-section">
+  <h2>What Our Clients Say</h2>
+  <p>Discover what makes our beauty services special.</p>
+
+  <div class="review-slider">
+    <div class="review-stars">★★★★★</div>
+
+    <p id="review-text">
+      Sample review: I absolutely love my lashes!
+      They look beautiful and natural.
+    </p>
+
+    <h3 id="review-name">Jessica M </h3>
+
+    <p id="review-service">Eyelash Extensions</p>
+
+    <div class="review-controls">
+      <button type="button" id="prev-review">
+        &#10094; Previous
+      </button>
+
+      <button type="button" id="next-review">
+        Next &#10095;
+      </button>
+    </div>
+
+    <p id="review-counter">1 / 3</p>
+  </div>
+
+ 
+</section>
+
+<section id="booking" class="booking-section">
+  <p class="booking-label">YOUR BEAUTY APPOINTMENT</p>
+  <h2>Request an Appointment</h2>
+  <p>Tell us a little about your desired service,
+     and we will help you plan your visit.</p>
+
+  <form class="booking-form" id="booking-form" onsubmit="showAppointmentConfirmation()">
+    <label for="client-name">Full Name</label>
+    <input type="text" id="client-name"
+           name="name" placeholder="Your full name" required>
+
+    <label for="client-email">Email Address</label>
+    <input type="email" id="client-email"
+           name="email" placeholder="Your email address" required>
+
+    
+<label>Select Your Services</label>
+
+<div class="service-options">
+  <label>
+    <input type="checkbox" name="services"
+           value="Eyelash Extensions" data-price="120">
+    Eyelash Extensions — $120
+  </label>
+
+  <label>
+    <input type="checkbox" name="services"
+           value="Keratin Lash Lift" data-price="95">
+    Keratin Lash Lift — $95
+  </label>
+
+  <label>
+    <input type="checkbox" name="services"
+           value="Brow Shaping" data-price="35">
+    Brow Shaping — $35
+  </label>
+
+  <label>
+    <input type="checkbox" name="services"
+           value="Brow Lamination" data-price="85">
+    Brow Lamination — $85
+  </label>
+</div>
+
+    <div class="price-calculator">
+    <p>Estimated Service Price:</p>
+    <h3 id="estimated-price">$0.00</h3>
+    <small>Final pricing may vary.</small>
+</div>
+
+    <label for="client-date">Preferred Date</label>
+    <input type="date" id="client-date"
+           name="date" required>
+
+    <label for="client-message">Additional Notes</label>
+    <textarea id="client-message" name="message"
+              rows="4"
+              placeholder="Tell us about your preferred style or any questions"></textarea>
+
+    <button type="submit" class="booking-submit">
+      Send Appointment Request
+    </button>
+  </form>
+</section>
+   <script src="script.js"></script> 
+</body>
+</html>
